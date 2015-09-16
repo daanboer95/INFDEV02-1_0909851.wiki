@@ -1,2 +1,2 @@
-Welcome to the INFDEV02-1_0909851 wiki!
+![chubbybunny](http://i.imgur.com/OIDZkVs.jpg)
 This is the page of Daan Boer!
